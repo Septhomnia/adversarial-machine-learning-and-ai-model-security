@@ -1,11 +1,9 @@
 # Adversarial Machine Learning and AI Model Security
 
-> **Academic research project.** This repository contains a university group
-> project (a literature-review report and a presentation) completed for
-> *Cyber Security (1400002063)*, Assessment 3, Fall 2026–2027, Department of
-> Software and Computer Engineering, Faculty of Engineering and Natural
-> Sciences, Istanbul Atlas University. It is student coursework, not
-> peer-reviewed research or professional security guidance.
+This repository contains an academic group research project completed for the
+Cyber Security course (1400002063) at Istanbul Atlas University during the
+Fall 2026–2027 semester. The project consists of a literature-based research
+report and a presentation.
 
 ## Overview
 
@@ -36,15 +34,13 @@ defenses and regular testing are recommended.
 
 | File | Description |
 |---|---|
-| [`docs/report/CS29-T08-1400002063-A3-CyberSecurity_Report.pdf`](docs/report/CS29-T08-1400002063-A3-CyberSecurity_Report.pdf) | Public version of the full written report (PDF, 16 pages) |
-| [`docs/presentation/CS29-T08-1400002063-A3-CyberSecurity_Presentation.pptx`](docs/presentation/CS29-T08-1400002063-A3-CyberSecurity_Presentation.pptx) | Public version of the project presentation (PowerPoint, 15 slides) |
+| [`docs/report/CS29-T08-1400002063-A3-CyberSecurity_Report.pdf`](docs/report/CS29-T08-1400002063-A3-CyberSecurity_Report.pdf) | Full research report (PDF, 16 pages) |
+| [`docs/presentation/CS29-T08-1400002063-A3-CyberSecurity_Presentation.pptx`](docs/presentation/CS29-T08-1400002063-A3-CyberSecurity_Presentation.pptx) | Project presentation (PowerPoint, 15 slides) |
 | [`CITATION.cff`](CITATION.cff) | Citation metadata |
 | [`CHECKSUMS.sha256`](CHECKSUMS.sha256) | SHA-256 hashes of the two documents |
 
-The documents in this repository are the public versions of the authors'
-academic project. They are included unmodified, exactly as provided by the
-authors. To verify them, run `sha256sum -c CHECKSUMS.sha256` from the
-repository root.
+The documents are included unmodified, exactly as provided by the authors. To
+verify them, run `sha256sum -c CHECKSUMS.sha256` from the repository root.
 
 ## Contributors
 
