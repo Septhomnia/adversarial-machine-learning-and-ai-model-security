@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Adversarial Machine Learning and AI Model Security"
+type: report
+abstract: >-
+  Academic group project (Cyber Security, Assessment 3, Fall 2026-2027,
+  Istanbul Atlas University) reviewing attacks on machine learning models,
+  the vulnerabilities they exploit, and defenses for protecting AI systems.
+authors:
+  - family-names: "Rüzgar"
+    given-names: "Esra"
+  - family-names: "Biçen"
+    given-names: "Belinay"
+  - family-names: "Bingöl"
+    given-names: "Halit"
+  - family-names: "Küçük"
+    given-names: "Işılay"
+  - family-names: "Kaya"
+    given-names: "Taha Alp"
+repository-code: "https://github.com/Septhomnia/adversarial-machine-learning-and-ai-model-security"
+keywords:
+  - adversarial machine learning
+  - AI security
+  - evasion attacks
+  - data poisoning
+  - backdoor attacks
+  - defense-in-depth
